@@ -33,3 +33,13 @@ make build
 ```
 make start
 ```
+
+### Install ground truth data
+```
+make prepare-default-gt
+```
+
+This step currently fails to install any GT data from https://github.com/tboenig/
+because the related repositories meanwhile have new incompatible releases.
+
+Therefore that GT data must be installed manually.
