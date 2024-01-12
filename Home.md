@@ -7,3 +7,29 @@ Older versions of Docker worked with a separate `docker-compose`.
 Therefore neither older versions of Docker nor `podman-compose` can be used without code modifications.
 
 Luckily it is possible to run alternative commands.
+
+### Install podman and podman-compose
+
+`podman` is provided by Debian / Ubuntu, so simply install it:
+```
+apt install podman
+```
+
+`podman-compose` is also provided by Debian / Ubuntu, but too old.
+Therefore get a newer version from PyPI and install it in a virtual environment:
+```
+python3 -m venv venv
+source venv/bin/activate
+pip install -U pip setuptools
+pip install podman-compose
+```
+
+### Build container image
+```
+make build
+```
+
+### Start container app
+```
+make start
+```
