@@ -3,11 +3,16 @@ Welcome to the quiver-benchmarks wiki!
 ## Using quiver-benchmarks with podman
 
 The current code uses `docker compose` which requires Docker Desktop.
-Older versions of Docker worked with a separate `docker-compose`.
-Therefore neither older versions of Docker nor `podman-compose` can be used without code modifications.
+Docker Desktop is non-free software and uses a license with license fees.
+Free usage is restricted to a few cases which might not apply.
+Therefore alternatives might be desired.
+
+Older versions of Docker which had a more liberal license worked with a separate `docker-compose` and are no longer available.
+The free alternative Podman uses `podman-compose`.
+Neither `docker-compose` nor `podman-compose` can be used without code modifications.
 
 Luckily it is possible to add support for `podman` / `podman-compose`.
-Branch https://github.com/UB-Mannheim/quiver-benchmarks/tree/fixes contains the necessary modifications.
+The Git branch https://github.com/UB-Mannheim/quiver-benchmarks/tree/fixes contains the necessary modifications.
 
 ### Install podman and podman-compose
 
