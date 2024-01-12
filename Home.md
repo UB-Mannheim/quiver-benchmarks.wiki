@@ -26,6 +26,15 @@ pip install -U pip setuptools
 pip install podman-compose
 ```
 
+### Get quiver-benchmarks
+Here the fork from UB Mannheim is used to get the required modifications for `podman`.
+```
+mkdir -p ~/src/github/OCR-D
+cd ~/src/github/OCR-D
+git clone --branch fixes https://github.com/UB-Mannheim/quiver-benchmark.git
+cd quiver-benchmark
+```
+
 ### Build container image
 ```
 make build
@@ -61,4 +70,9 @@ curl -Lo 17_fontmix_simple.zip https://github.com/tboenig/17_fontmix_simple/rele
 curl -Lo 18_fontmix_complex.zip https://github.com/tboenig/18_fontmix_complex/releases/download/v1.0.0/bagitDump-v10.zip
 cd ..
 make prepare-default-gt
+```
+
+### Run the benchmark tests
+```
+make run
 ```
