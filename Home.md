@@ -16,7 +16,8 @@ Branch https://github.com/UB-Mannheim/quiver-benchmarks/tree/fixes contains the 
 apt install podman
 ```
 
-`podman-compose` is also provided by Debian / Ubuntu, but too old.
+`podman-compose` is also provided by Debian / Ubuntu, but too old
+(see [Debian bug report](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1060666)).
 Therefore get a newer version from PyPI and install it in a virtual environment:
 ```
 python3 -m venv venv
