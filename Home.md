@@ -73,6 +73,19 @@ make prepare-default-gt
 ```
 
 ### Run the benchmark tests
+Running all benchmark tests takes several hours:
 ```
 make run
 ```
+Repeated executions of this command will skip tests with existing results and only run new tests.
+Each execution writes a new logfile in directory `logs/`.
+
+### Add more benchmark tests
+Additional tests can either clone existing tests and change process parameters
+(for example use a different OCR model) or implement a completely different OCR-D workflow.
+Add them to the directory `workflows/ocrd_workflows/` which already contains some benchmark tests.
+Make sure that the filename of an OCR benchmark ends with `_ocr.txt`.
+
+### Create reports
+A summary of all test results is written to data/*.json.
+TODO: how to create a nice report from the JSON file.
