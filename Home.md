@@ -21,9 +21,9 @@ The Git branch https://github.com/UB-Mannheim/quiver-benchmarks/tree/fixes conta
 apt install podman
 ```
 
-`podman-compose` is also provided by Debian / Ubuntu, but too old
+`podman-compose` is also provided by Debian / Ubuntu, but the version from Debian bookworm is too old
 (see [Debian bug report](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1060666)).
-Therefore get a newer version from PyPI and install it in a virtual environment:
+Therefore either get a newer version either from bookworm-backports or from PyPI and install it in a virtual environment:
 ```
 python3 -m venv venv
 source venv/bin/activate
